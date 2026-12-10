@@ -142,7 +142,9 @@ export const ConsultantInformation = () => {
 						<button
 							type="button"
 							className="tertiary profile__editButton"
-							aria-label={translate('profile.data.edit.button.edit')}
+							aria-label={translate(
+								'profile.data.edit.button.edit'
+							)}
 							title={translate('profile.data.edit.button.edit')}
 							onClick={() => {
 								setIsEditEnabled(true);
