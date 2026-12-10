@@ -1431,8 +1431,8 @@
 			"registrationLink": {
 				"override": {
 					"label": "Direktlink aus der OBP 2.1 (sobald verfügbar)",
-					"placeholder": "https://www.diakonie.de/...",
-					"invalid": "Bitte geben Sie einen gültigen https-Link auf der Domain diakonie.de ein.",
+					"placeholder": "https://diakonie.onlineberatung.net/...",
+					"invalid": "Bitte geben Sie einen gültigen https-Link auf der Domain diakonie.onlineberatung.net ein.",
 					"save": "Speichern",
 					"delete": "Entfernen"
 				}

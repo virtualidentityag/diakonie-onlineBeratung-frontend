@@ -9,13 +9,14 @@ import { Button, ButtonItem, BUTTON_TYPES } from '../button/Button';
 import { Text } from '../text/Text';
 
 /** the registration redirect URL must point at this domain or a subdomain of it. */
-export const ALLOWED_REGISTRATION_DOMAIN = 'diakonie.de';
+export const ALLOWED_REGISTRATION_DOMAIN = 'diakonie.onlineberatung.net';
 
 /**
  * Accepts only an absolute https URL without user-info whose host is exactly the allowed domain or a
  * subdomain of it. This rejects look-alike bypasses such as
- * `https://diakonie.de.evil.com`, `https://evil-diakonie.de`,
- * `https://evil.com/diakonie.de` and `https://diakonie.de@evil.com`.
+ * `https://diakonie.onlineberatung.net.evil.com`, `https://evil-diakonie.onlineberatung.net`,
+ * `https://caritas.onlineberatung.net`, `https://evil.com/diakonie.onlineberatung.net`
+ * and `https://diakonie.onlineberatung.net@evil.com`.
  */
 export const isValidRegistrationUrl = (value: string): boolean => {
 	let url: URL;
