@@ -104,6 +104,8 @@ export const ConsultantInformation = () => {
 				}
 			})
 			.catch((error) => {
+				// the save failed: show the persisted url again, not the unsaved draft
+				setEditedRegistrationUrl(userData.registrationUrl ?? '');
 				addNotification({
 					notificationType: NOTIFICATION_TYPE_ERROR,
 					title: translate('profile.notifications.error.title'),
@@ -137,15 +139,17 @@ export const ConsultantInformation = () => {
 						semanticLevel="5"
 					/>
 					{isEditable && !isEditEnabled && (
-						<span
-							role="button"
-							className="tertiary"
+						<button
+							type="button"
+							className="tertiary profile__editButton"
+							aria-label={translate('profile.data.edit.button.edit')}
+							title={translate('profile.data.edit.button.edit')}
 							onClick={() => {
 								setIsEditEnabled(true);
 							}}
 						>
-							<PenIcon />
-						</span>
+							<PenIcon aria-hidden="true" focusable="false" />
+						</button>
 					)}
 				</div>
 				{isConsultant && (

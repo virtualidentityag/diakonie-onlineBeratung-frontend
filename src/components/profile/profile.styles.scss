@@ -520,6 +520,15 @@ $profile-footer-justify-content: center !default;
 	}
 }
 
+// pencil that opens the profile edit mode: a native button for keyboard
+// access, without the default button look
+.profile__editButton {
+	padding: 0;
+	border: none;
+	background: none;
+	cursor: pointer;
+}
+
 // registration redirect override input
 .profile__registrationUrlOverride {
 	display: flex;

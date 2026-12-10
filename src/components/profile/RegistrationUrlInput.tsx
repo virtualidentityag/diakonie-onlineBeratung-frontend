@@ -127,6 +127,9 @@ export const RegistrationUrlInput = ({
 				type="url"
 				className="profile__registrationUrlOverride__input"
 				value={value}
+				// read-only while saving/deleting, so the reload afterwards cannot
+				// overwrite what was typed in the meantime
+				disabled={isSubmitting}
 				placeholder={translate(
 					'profile.data.registrationLink.override.placeholder'
 				)}
